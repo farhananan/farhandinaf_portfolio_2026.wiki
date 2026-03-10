@@ -11,7 +11,7 @@ For this project I will only be making it for my year 11 projects, and will begi
 My website is made so that others can see my projects
 For students or teachers to see the projects i have done
 
-#Requirements and Specs
+## Requirements and Specs
 
 - Navigation bar
 - About me
