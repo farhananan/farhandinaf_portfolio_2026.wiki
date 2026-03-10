@@ -9,3 +9,16 @@ For this project I will only be making it for my year 11 projects, and will begi
 
 ## End users
 My website is made so that others can see my projects
+For students or teachers to see the projects i have done
+
+#Requirements and Specs
+
+- Navigation bar
+- About me
+- Projects section
+
+
+
+## Relevant implications
+
+I will try to find the root cause and fix it
