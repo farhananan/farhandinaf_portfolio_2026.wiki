@@ -8,17 +8,25 @@ It will also be publicly available so any potential employers can stumble across
 For this project I will only be making it for my year 11 projects, and will begin with just a single project before extending it.
 
 ## End users
-My website is made so that others can see my projects
-For students or teachers to see the projects i have done
+My website is designed for students, teachers and anyone who wants to view the projects that i have created.Users should be able to easily learn about me, my skills and the works that i have completed.
 
 ## Requirements and Specs
 
-- Navigation bar
-- About me
-- Projects section
+- A clear navigation bar
+- An About Me section
+- A Projects section
+- Readable fonts and headings
 
 
 
 ## Relevant implications
 
-I will try to find the root cause and fix it
+## Usability
+The website should be simple to navigate so users can quickly find the information they need.
+
+## Aesthetics
+
+I will use matching colours,spacing and project cards to make this website look clean and organised
+
+## Functionality
+I will test the navigation links and website sections to make sure everything works properly.
